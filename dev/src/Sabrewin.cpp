@@ -66,7 +66,7 @@ const char *wVERSION = THISVER;
 #include "wincntrl.h"
 
 LRESULT CALLBACK WndProc ( HWND hWnd, unsigned int iMessage,
-								  unsigned int wParam, LONG lParam );
+								  WPARAM wParam, LPARAM lParam );
 
 void initGraphics();
 void initSound();
@@ -550,7 +550,7 @@ int MessageHook()
 }
 
 LRESULT CALLBACK WndProc ( HWND hWnd, unsigned int iMessage,
-								  unsigned int wParam, LONG lParam )
+								  WPARAM wParam, LPARAM lParam )
 {
    float XPos, YPos;
    static int wmsize_flag = 0;

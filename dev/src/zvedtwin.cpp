@@ -54,7 +54,7 @@
 // ------------------------------------------------------------
 
 LRESULT CALLBACK WndProc ( HWND hWnd, unsigned int iMessage,
-								  unsigned int wParam, LONG lParam );
+								  WPARAM wParam, LPARAM lParam );
 
 void initGraphics();
 int MessageHook();
@@ -217,7 +217,7 @@ int MessageHook()
 }
 
 LRESULT CALLBACK WndProc ( HWND hWnd, unsigned int iMessage,
-								  unsigned int wParam, LONG lParam )
+								  WPARAM wParam, LPARAM lParam )
 {
    float XPos, YPos;
    switch ( iMessage )
