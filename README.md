@@ -31,6 +31,12 @@ docker run --rm -v msvc-arm32:/opt/msvc -v "$PWD":/src tenox7/pint40sdk nmake
 
 NT 3.5 has the joystick API of Windows 3.1, so on PINT 3.5 the game reads only the joystick's X, Y and buttons.
 
+## Windows XP on ARM64
+
+The game also builds for Windows XP on ARM64 with Microsoft C for ARM64 and the kit of
+[PiXPSP1](https://github.com/danifunker/PiXPSP1) (a port of Windows XP SP1 to ARM64, for the Raspberry Pi 4 and QEMU): XP's ARM64 headers,
+import libraries and msvcrt.dll. `nmake`, with the Makefile as it is. Built, not run yet.
+
 ## Credits
 
 Copyright (c) 1997/1998 by Dan Hammer
